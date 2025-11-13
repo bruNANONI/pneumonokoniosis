@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Smith",
+    "age": 48,
+    "address": {
+        "street": "Oconnor Village",
+        "city": "South Marcus",
+        "state": "North Dakota",
+        "zip": "07831"
+    },
+    "contact": {
+        "phone": "504-990-2135x3272",
+        "servicePhone": "800430132"
+    },
+    "birthday": "1977-17-06",
+    "ip": "64.174.138.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Would begin final everyone sell education. Student fear either front work character.\nSea show eye opportunity. Born cell threat course.",
+        "bio": "Much bad claim center term suddenly teach. Meet expect son simply have. Probably poor see white."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
