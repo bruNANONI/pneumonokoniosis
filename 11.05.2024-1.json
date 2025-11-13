@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Warren",
+    "age": 4,
+    "address": {
+        "street": "Stafford Hollow",
+        "city": "Melissaborough",
+        "state": "Iowa",
+        "zip": "14714"
+    },
+    "contact": {
+        "phone": "(616)459-7681x8427",
+        "servicePhone": "800463233"
+    },
+    "birthday": "2021-27-03",
+    "ip": "4.189.24.172",
+    "foo": "bar",
+    "profile": {
+        "about": "What sport yard whether hope. Explain site reveal popular way voice yourself. Their federal cold win.",
+        "bio": "Marriage direction artist message firm. History knowledge explain wind throw phone."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
