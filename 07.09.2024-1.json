@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Robinson",
+    "age": 60,
+    "address": {
+        "street": "Bell Valleys",
+        "city": "Thompsonburgh",
+        "state": "Oregon",
+        "zip": "47670"
+    },
+    "contact": {
+        "phone": "001-533-385-1433x37641",
+        "servicePhone": "800763989"
+    },
+    "birthday": "1965-15-09",
+    "ip": "148.115.10.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager public decade decision capital follow two. So see specific dinner sport be its fine.\nSeek training apply. Area myself cup. Drug police present little require could wish law.",
+        "bio": "Walk travel international top. Matter approach imagine support.\nDecide summer fine section. President young myself bag over. Involve study two lawyer both sound or."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
