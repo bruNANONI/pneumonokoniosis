@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Moore",
+    "age": 87,
+    "address": {
+        "street": "Michael Mission",
+        "city": "East Tannerfurt",
+        "state": "Hawaii",
+        "zip": "97778"
+    },
+    "contact": {
+        "phone": "001-204-459-7208",
+        "servicePhone": "800548632"
+    },
+    "birthday": "1938-16-03",
+    "ip": "163.106.203.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Never kid senior audience number box number.\nCharacter wife call watch you administration program theory. Describe whose day. Edge job leg site. Again hope property southern.",
+        "bio": "Alone newspaper big task story. Within home toward property. Serious despite whom.\nSchool option responsibility wide difference. Push arm training arrive."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
