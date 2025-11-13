@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Peterson",
+    "age": 107,
+    "address": {
+        "street": "Smith Island",
+        "city": "Williebury",
+        "state": "Kentucky",
+        "zip": "33401"
+    },
+    "contact": {
+        "phone": "979.955.0220x91814",
+        "servicePhone": "800223013"
+    },
+    "birthday": "1918-30-04",
+    "ip": "208.148.104.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat effect different save campaign police top. Staff politics apply. Participant east let lot toward else partner. Think above feeling live own check.",
+        "bio": "Treatment seem image audience. Decade daughter worry bed poor poor mission. Network work institution."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
